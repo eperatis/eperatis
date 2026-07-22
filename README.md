@@ -1,6 +1,8 @@
 ### Hi there 👋
 
-My name is Attila Eperjesi and I'm a mid level software engineer with a Bachelor's degree in Computer Science and Engineering and experience in JavaScript, TypeScript and Angular. Also, interested learning  machine learning and do cool stuff in my spare time.
+My name is Attila David Eperjesi and I'm a mid level software engineer with a Bachelor's degree in Computer Science and Engineering and experience in JavaScript, TypeScript, NodeJS and frameworks like Angular and NextJS. Also, interested learning machine learning, creating usefull apps for local LLMs.
+
+#### Looking for job with sponsorship in Melbourne, Australia. Currently living in Budapest, Hungary. Inprogress of skill assesment and preparing for IELTS language test. Feel free to send an email or drop a message on LinkedIn.
 
 <!--
 ---
