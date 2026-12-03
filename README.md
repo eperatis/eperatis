@@ -1,6 +1,8 @@
 ### Hi there 👋
 
-My name is Attila David Eperjesi and I'm a mid level software engineer with a Bachelor's degree in Computer Science and Engineering and experience in JavaScript, TypeScript, NodeJS and frameworks like Angular and NestJS. 
+Full-stack engineer at EPAM in Budapest. I work on a brokerage platform for a
+financial client: around 150 microservices and microfrontends, Node.js, NestJS and
+TypeScript on the backend, Angular on the frontend.
 
 What I'm into right now? 
  - Building useful apps powered by **local LLMs**. 
@@ -9,7 +11,7 @@ What I'm into right now?
 
  - Hobby projects in **Python** and **Go**
 
-#### Looking for job with sponsorship in Melbourne, Australia. Currently living in Budapest, Hungary. 
+#### I'm planning a move to Melbourne, Australia and I'm open to roles there with visa sponsorship.
 
 #### Get in touch
 [LinkedIn](https://www.linkedin.com/in/attila-eperjesi-403360216/) · [Email](mailto:attila.eperjesi04@gmail.com)
